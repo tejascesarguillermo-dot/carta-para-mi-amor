@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carta de Amor</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, cursive;
+        background: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .screen {
+        display: none;
+        text-align: center;
+        width: 90%;
+        max-width: 600px;
+    }
+
+    .active {
+        display: block;
+    }
+
+    /* Sobre */
+    .envelope {
+        width: 250px;
+        height: 160px;
+        background: #f8c8dc;
+        position: relative;
+        margin: auto;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    .envelope::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        border-left: 125px solid transparent;
+        border-right: 125px solid transparent;
+        border-top: 80px solid #f4a7c1;
+    }
+
+    .envelope-text {
+        position: absolute;
+        bottom: 20px;
+        width: 100%;
+        text-align: center;
+        color: #b03060;
+        font-weight: bold;
+    }
+
+    /* Ventanas rosas */
+    .window {
+        background: #f8c8dc;
+        padding: 25px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    h1, h2 {
+        color: #b03060;
+    }
+
+    button {
+        background: #ff4f8b;
+        border: none;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #e63b74;
+    }
+
+    .reasons {
+        text-align: left;
+        max-height: 300px;
+        overflow-y: auto;
+    }
+</style>
+</head>
+<body>
+<audio autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+<div class="screen active" id="screen1">
+    <div class="envelope" onclick="nextScreen(2)">
+        <div class="envelope-text">Presiona para abrir 💌</div>
+    </div>
+</div>
+<div class="screen" id="screen2">
+    <div class="window">
+        <h1>100 razones para amarte</h1>
+    </div>
+
+    <div class="window reasons">
+        <ol>
+            <li>Tus enojos</li>
+            <li>Tus ojos</li>
+            <li>tus gestos</li>
+            <li>Tu sonrisa</li>
+            <li>Tu pelo</li>
+            <li>Tus labios</li>
+            <li>Tu risa</li>
+            <li>Tu forma de hablar</li>
+            <li>Tu forma de mirar</li>
+            <li>Tu voz</li>
+            <li>Tus abrazos</li>
+            <li>Tus besos</li>
+            <li>Cómo me miras</li>
+            <li>Cómo me haces reír</li>
+            <li>Cómo me haces sentir</li>
+            <li>Tu ternura</li>
+            <li>Tu cariño</li>
+            <li>Tu dulzura</li>
+            <li>Tu forma de ser</li>
+            <li>Tu personalidad</li>
+            <li>Tu manera de amar</li>
+            <li>Tu paciencia</li>
+            <li>Tu apoyo</li>
+            <li>Tu sinceridad</li>
+            <li>Tu confianza</li>
+            <li>Tu energía</li>
+            <li>Tu vibra</li>
+            <li>Tu presencia</li>
+            <li>Tu esencia</li>
+            <li>Tu corazón</li>
+            <li>Tus detalles</li>
+            <li>Tu manera de quererme</li>
+            <li>Tu forma de cuidarme</li>
+            <li>Cómo me entiendes</li>
+            <li>Cómo me escuchas</li>
+            <li>Cómo me apoyas</li>
+            <li>Cómo me haces sentir especial</li>
+            <li>Cómo me das paz</li>
+            <li>Cómo me haces feliz</li>
+            <li>Cómo me inspiras</li>
+            <li>Cómo me motivas</li>
+            <li>Cómo me completas</li>
+            <li>Cómo me haces sentir amado/a</li>
+            <li>Cómo me haces sonreír</li>
+            <li>Cómo me haces soñar</li>
+            <li>Cómo me haces creer en el amor</li>
+            <li>Porque eres tú</li>
+            <li>Porque eres única/o</li>
+            <li>Porque eres especial</li>
+            <li>Porque eres increíble</li>
+            <li>Porque eres hermosa/o</li>
+            <li>Porque eres mi persona favorita</li>
+            <li>Porque eres mi lugar seguro</li>
+            <li>Porque eres mi calma</li>
+            <li>Porque eres mi alegría</li>
+            <li>Porque eres mi felicidad</li>
+            <li>Porque eres mi amor</li>
+            <li>Porque eres mi todo</li>
+            <li>Porque te quiero</li>
+            <li>Porque te amo</li>
+            <li>Porque te adoro</li>
+            <li>Porque te necesito</li>
+            <li>Porque te extraño</li>
+            <li>Porque te pienso</li>
+            <li>Porque te siento</li>
+            <li>Porque te llevo en mi corazón</li>
+            <li>Porque te llevo en mi mente</li>
+            <li>Porque te llevo en mi alma</li>
+            <li>Porque te elijo</li>
+            <li>Porque te elijo hoy</li>
+            <li>Porque te elijo mañana</li>
+            <li>Porque te elijo siempre</li>
+            <li>Porque contigo quiero todo</li>
+            <li>Porque contigo soy feliz</li>
+            <li>Porque contigo quiero vivir</li>
+            <li>Porque contigo quiero amar</li>
+            <li>Porque contigo quiero soñar</li>
+            <li>Porque contigo quiero crecer</li>
+            <li>Porque contigo quiero estar</li>
+            <li>Porque contigo quiero siempre</li>
+            <li>Porque eres mi casualidad más bonita</li>
+            <li>Porque eres mi mejor decisión</li>
+            <li>Porque eres mi amor verdadero</li>
+            <li>Porque eres mi presente</li>
+            <li>Porque eres mi futuro</li>
+            <li>Porque me haces sentir afortunado/a</li>
+<li>Porque me haces sentir orgulloso/a de ti</li>
+<li>Porque me haces sentir tranquilo/a</li>
+<li>Porque me haces sentir en paz</li>
+<li>Porque me haces sentir amado/a de verdad</li>
+<li>Porque me haces sentir importante</li>
+<li>Porque me haces sentir especial todos los días</li>
+<li>Porque me haces sentir que valgo</li>
+<li>Porque me haces sentir seguro/a</li>
+<li>Porque me haces sentir completo/a contigo</li>
+<li>Porque me haces sentir que todo es posible</li>
+<li>Porque me haces sentir que no estoy solo/a</li>
+<li>Porque me haces sentir que siempre tengo a alguien</li>
+<li>Porque simplemente eres el amor de mi vida</li>
+<li>simplemete por ser tu</li>
+        </ol>
+    </div>
+
+    <button onclick="nextScreen(3)">Siguiente</button>
+</div>
+<div class="screen" id="screen3">
+    <div class="window">
+        <h2>Lo que siento por ti</h2>
+    </div>
+
+    <div class="window">
+        <p>
+            solo queria que sepas lo demasiado que te amo, que estos meses contigo
+            han sido los mejores de mi vida, eres la persona que siempre desee terner 
+            que cada momento contigo es especila para mi cada momento cada risa 
+            cada que pasamos algo juntos cada que te enojas y haces esas caras 
+            tan particulares de ti en ese momento me doy cuenta que realmente estoy
+            enamorado de lo especial que eres para mi del sentir que hice algo mal para 
+            que te enojes de esa manera pero en fin ese no es el punto, lo importante es
+            la manera en la que tu me haces sentir que cada dia que paso junto a ti estoy
+            seguro que eres el amor de mi vida y cada dia que me queda de vida quiero 
+            pasarlo junto a ti.
+        </p>
+    </div>
+
+    <button onclick="nextScreen(4)">Por último</button>
+</div>
+<div class="screen" id="screen4">
+    <div class="window">
+        <h1>Ya solo quería decirte…</h1>
+        <p>
+            que te amo, te amo de la manera mas sincera y como no te imaginas que siempre te amare 
+            por que para mi siempre seras tu, incluso si yo no soy para para ti, tu para mi 
+            si en todo momento, por que te amo con mi vida 
+
+        </p>
+    </div>
+</div>
+
+<script>
+    function nextScreen(num) {
+        document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+        document.getElementById('screen' + num).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
